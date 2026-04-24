@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magic Bhaiya — Card Magician & Content Creator</title>
+  <meta name="description" content="Magic Bhaiya — Bangladesh's premier card magician and content creator. Witness impossible illusions and extraordinary card magic." />
+  <link rel="icon" href="assets/logo/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Fonts preloaded via CSS @import -->
+</head>
+<body>
+
+  <!-- ── Background Atmosphere ── -->
+  <div class="stars-bg"></div>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+
+  <!-- ══════════════════════════════
+       NAVBAR
+  ══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo/logo.png" alt="Magic Bhaiya Logo" />
+        <div>
+          <div class="nav-logo-text">Magic Bhaiya</div>
+          <div class="nav-logo-sub">Card Magician</div>
+        </div>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="learning.html">Learning</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <a href="learning.html" class="btn btn-primary nav-cta">Start Learning</a>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav class="nav-mobile" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="learning.html">Learning</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:16px">Book a Show</a>
+  </nav>
+
+  <!-- ══════════════════════════════
+       HERO SECTION
+  ══════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+
+    <!-- Floating card decorations -->
+    <div class="hero-cards" aria-hidden="true">
+      <div class="floating-card">♠️</div>
+      <div class="floating-card">♥️</div>
+      <div class="floating-card">♦️</div>
+      <div class="floating-card">♣️</div>
+    </div>
+
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="hero-content">
+
+        <p class="hero-eyebrow">Welcome to the world of magic</p>
+
+        <h1 class="hero-title">
+          <span class="accent">Magic</span><br>Bhaiya
+        </h1>
+
+        <p class="hero-subtitle">
+          Card Magician<span class="sep">✦</span>Content Creator
+        </p>
+
+        <p class="hero-desc">
+          From the streets of Bangladesh to screens across the world —
+          I craft moments of pure wonder through the art of card magic.
+          Every performance is an experience you'll never forget.
+        </p>
+
+        <div class="hero-btns">
+          <a href="portfolio.html" class="btn btn-primary">
+            <span>✨</span> View Portfolio
+          </a>
+          <a href="contact.html" class="btn btn-outline">
+            <span>📩</span> Contact Me
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div>
+            <span class="stat-num" data-target="100" data-suffix="+">100+</span>
+            <span class="stat-label">Shows Performed</span>
+          </div>
+          <div>
+            <span class="stat-num" data-target="100" data-suffix="K+">100K+</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div>
+            <span class="stat-num" data-target="8" data-suffix="+">8+</span>
+            <span class="stat-label">Years of Magic</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FEATURED WORKS
+  ══════════════════════════════ -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">✦ Highlights ✦</span>
+        <h2 class="section-title">Featured Works</h2>
+        <p class="section-subtitle">A glimpse into some of my most remarkable magic moments and viral content.</p>
+        <div class="divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <div class="featured-grid">
+
+        <!-- Card 1 -->
+        <div class="featured-card fade-up" data-delay="0">
+          <div class="featured-thumb">
+            <!-- Replace src with your actual image path: assets/images/featured-1.jpg -->
+            <img src="assets/images/featured-1.jpg"
+                 alt="Card Prediction Trick"
+                 onerror="this.style.display='none';this.parentElement.innerHTML+='🃏'" />
+            <div class="thumb-overlay"></div>
+          </div>
+          <div class="featured-body">
+            <span class="featured-tag">Card Magic</span>
+            <h3>The Blind Prediction</h3>
+            <p>I predict a randomly chosen card before the spectator even picks it — a mind-bending experience.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="featured-card fade-up" data-delay="100">
+          <div class="featured-thumb">
+            <img src="assets/images/featured-2.jpg"
+                 alt="Street Magic Performance"
+                 onerror="this.style.display='none';this.parentElement.innerHTML+='✨'" />
+            <div class="thumb-overlay"></div>
+          </div>
+          <div class="featured-body">
+            <span class="featured-tag">Street Magic</span>
+            <h3>Street Reactions Bangladesh</h3>
+            <p>Real people, real reactions — taking magic to the streets of Dhaka and beyond.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="featured-card fade-up" data-delay="200">
+          <div class="featured-thumb">
+            <img src="assets/images/featured-3.jpg"
+                 alt="Online Magic Session"
+                 onerror="this.style.display='none';this.parentElement.innerHTML+='🎩'" />
+            <div class="thumb-overlay"></div>
+          </div>
+          <div class="featured-body">
+            <span class="featured-tag">Online Show</span>
+            <h3>Virtual Magic Experience</h3>
+            <p>Magic through the screen — interactive live sessions where the impossible happens online.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:48px;" class="fade-up">
+        <a href="portfolio.html" class="btn btn-outline">View All Works &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       LEARNING PLATFORM PREVIEW
+  ══════════════════════════════ -->
+  <section class="section" style="background: var(--bg-secondary); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">✦ Learn Magic ✦</span>
+        <h2 class="section-title">Start Learning</h2>
+        <p class="section-subtitle">Free tutorials, structured learning paths, and premium courses coming soon — for all skill levels.</p>
+        <div class="divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <div class="featured-grid">
+        <div class="featured-card fade-up" style="text-align:center; padding:36px 28px;">
+          <div style="font-size:2.8rem; margin-bottom:16px;">🌱</div>
+          <h3 style="color:var(--text-primary); margin-bottom:10px;">Beginner Path</h3>
+          <p style="font-size:0.88rem;">Start from zero. Learn grips, shuffles, card forces, and your first 10 fully polished tricks.</p>
+          <div style="margin-top:20px;"><a href="learning.html#learning-path" class="btn btn-outline" style="padding:10px 20px; font-size:0.7rem;">Start Here</a></div>
+        </div>
+        <div class="featured-card fade-up" style="text-align:center; padding:36px 28px;" data-delay="100">
+          <div style="font-size:2.8rem; margin-bottom:16px;">🎓</div>
+          <h3 style="color:var(--text-primary); margin-bottom:10px;">Free Tutorials</h3>
+          <p style="font-size:0.88rem;">50+ free video tutorials covering card magic from basics to advanced sleight of hand — no sign-up needed.</p>
+          <div style="margin-top:20px;"><a href="learning.html#free-tutorials" class="btn btn-outline" style="padding:10px 20px; font-size:0.7rem;">Watch Free</a></div>
+        </div>
+        <div class="featured-card fade-up" style="text-align:center; padding:36px 28px;" data-delay="200">
+          <div style="font-size:2.8rem; margin-bottom:16px;">⭐</div>
+          <h3 style="color:var(--text-primary); margin-bottom:10px;">Premium Courses</h3>
+          <p style="font-size:0.88rem;">Structured full courses with assignments, feedback, and certificates of completion — launching soon.</p>
+          <div style="margin-top:20px;"><a href="learning.html#courses" class="btn btn-outline" style="padding:10px 20px; font-size:0.7rem;">Coming Soon</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CTA BANNER
+  ══════════════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner fade-up">
+        <h2>Ready to Experience Real Magic?</h2>
+        <p>Book a private show or send a message — let's create an unforgettable moment together.</p>
+        <div class="cta-btns">
+          <a href="contact.html" class="btn btn-primary">Book a Show ✨</a>
+          <a href="about.html"   class="btn btn-outline">Learn About Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div>
+          <a href="index.html" class="nav-logo" style="margin-bottom:0;">
+            <div class="nav-logo-icon">🃏</div>
+            <div>
+              <div class="nav-logo-text">Magic Bhaiya</div>
+              <div class="nav-logo-sub">Card Magician</div>
+            </div>
+          </a>
+          <p class="footer-brand-desc">Bangladesh's premier card magician — turning the ordinary into extraordinary, one card at a time.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/magicbhaiya" aria-label="Facebook" title="Facebook">f</a>
+            <a href="https://www.youtube.com/@MagicBhaiya5" aria-label="YouTube"  title="YouTube">▶</a>
+            <a href="https://www.instagram.com/sheikhsadaf.1971/?hl=en" aria-label="Instagram" title="Instagram">◎</a>
+            <a href="https://wa.me/8801909885030?text=Hi%20Magic%20Bhaiya%2C%20I%20want%20to%20book%20a%20show!" aria-label="WhatsApp" title="WhatsApp">✆</a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="learning.html">Learning</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Learning -->
+        <div class="footer-col">
+          <h5>Learning</h5>
+          <ul>
+            <li><a href="learning.html#learning-path">Learning Path</a></li>
+            <li><a href="learning.html#courses">Courses</a></li>
+            <li><a href="learning.html#free-tutorials">Free Tutorials</a></li>
+            <li><a href="learning.html#subscribe">Join Community</a></li>
+            <li><a href="learning.html#coming-soon">Coming Soon</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:sksadaf87@gmail.com">sksadaf87@gmail.com</a></li>
+            <li><a href="tel:+8801909885030">+880 1909885030</a></li>
+            <li><a href="#">Dhaka, Bangladesh</a></li>
+            <li><a href="contact.html">Send a Message</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2025 <span class="gold">Magic Bhaiya</span>. All rights reserved.
+        </p>
+        <p class="footer-tagline">✦ Where Impossible Becomes Possible ✦</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
